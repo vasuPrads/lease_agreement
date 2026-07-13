@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Amberson Plaza Lease Guide | Apt 764</title>
+
+  <meta
+    name="description"
+    content="Quick-reference lease guide for Apartment 764 at Amberson Plaza Apartments."
+  />
+
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --text: #172033;
+      --muted: #64748b;
+      --border: #e2e8f0;
+
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+
+      --success: #15803d;
+      --success-soft: #f0fdf4;
+
+      --warning: #b45309;
+      --warning-soft: #fffbeb;
+
+      --danger: #b91c1c;
+      --danger-soft: #fef2f2;
+
+      --purple: #7e22ce;
+      --purple-soft: #faf5ff;
+
+      --radius: 18px;
+      --shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family:
+        Inter,
+        ui-sans-serif,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    /* ------------------------------
+       HERO
+    ------------------------------ */
+
+    .hero {
+      background:
+        radial-gradient(
+          circle at top right,
+          rgba(96, 165, 250, 0.24),
+          transparent 34%
+        ),
+        linear-gradient(135deg, #0f172a 0%, #172554 55%, #1e3a8a 100%);
+
+      color: white;
+      padding: 72px 24px 60px;
+    }
+
+    .hero-inner {
+      width: min(1120px, 100%);
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+
+      padding: 7px 12px;
+      margin-bottom: 18px;
+
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+
+      background: rgba(255, 255, 255, 0.1);
+
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 850px;
+
+      font-size: clamp(2.3rem, 6vw, 4.6rem);
+      line-height: 1.05;
+      letter-spacing: -0.045em;
+    }
+
+    .hero-subtitle {
+      max-width: 760px;
+      margin: 20px 0 0;
+
+      color: #dbeafe;
+      font-size: 1.1rem;
+    }
+
+    /* ------------------------------
+       LEASE SUMMARY
+    ------------------------------ */
+
+    .lease-summary {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+
+      margin-top: 38px;
+    }
+
+    .summary-item {
+      padding: 18px;
+
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 14px;
+
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(8px);
+    }
+
+    .summary-label {
+      display: block;
+      margin-bottom: 4px;
+
+      color: #bfdbfe;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .summary-value {
+      font-size: 1.02rem;
+      font-weight: 750;
+    }
+
+    /* ------------------------------
+       LAYOUT
+    ------------------------------ */
+
+    .page {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 38px 0 80px;
+    }
+
+    .tenants {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+
+      margin-bottom: 28px;
+    }
+
+    .tenant {
+      padding: 9px 14px;
+
+      border: 1px solid var(--border);
+      border-radius: 999px;
+
+      background: var(--surface);
+
+      color: #334155;
+      font-size: 0.9rem;
+      font-weight: 650;
+    }
+
+    /* ------------------------------
+       CRITICAL NOTICE
+    ------------------------------ */
+
+    .critical-notice {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 16px;
+      align-items: start;
+
+      padding: 22px;
+      margin-bottom: 30px;
+
+      border: 1px solid #fecaca;
+      border-radius: var(--radius);
+
+      background: var(--danger-soft);
+    }
+
+    .critical-icon {
+      display: grid;
+      place-items: center;
+
+      width: 44px;
+      height: 44px;
+
+      border-radius: 12px;
+      background: #fee2e2;
+
+      font-size: 1.35rem;
+    }
+
+    .critical-notice h2 {
+      margin: 0 0 5px;
+      color: #991b1b;
+      font-size: 1.12rem;
+    }
+
+    .critical-notice p {
+      margin: 0;
+      color: #7f1d1d;
+    }
+
+    /* ------------------------------
+       CARDS
+    ------------------------------ */
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      position: relative;
+      overflow: hidden;
+
+      padding: 24px;
+
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .card::before {
+      content: "";
+
+      position: absolute;
+      top: 0;
+      left: 0;
+
+      width: 100%;
+      height: 4px;
+
+      background: var(--primary);
+    }
+
+    .card.warning::before {
+      background: var(--warning);
+    }
+
+    .card.danger::before {
+      background: var(--danger);
+    }
+
+    .card.success::before {
+      background: var(--success);
+    }
+
+    .card.purple::before {
+      background: var(--purple);
+    }
+
+    .card.full {
+      grid-column: 1 / -1;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+
+      margin-bottom: 15px;
+    }
+
+    .card-number {
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+
+      width: 38px;
+      height: 38px;
+
+      border-radius: 10px;
+
+      background: var(--primary-soft);
+      color: var(--primary);
+
+      font-size: 0.88rem;
+      font-weight: 800;
+    }
+
+    .warning .card-number {
+      background: var(--warning-soft);
+      color: var(--warning);
+    }
+
+    .danger .card-number {
+      background: var(--danger-soft);
+      color: var(--danger);
+    }
+
+    .success .card-number {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .purple .card-number {
+      background: var(--purple-soft);
+      color: var(--purple);
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 1.12rem;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+
+    .card ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .card li {
+      margin: 8px 0;
+      color: #475569;
+    }
+
+    .card li::marker {
+      color: var(--primary);
+    }
+
+    .warning li::marker {
+      color: var(--warning);
+    }
+
+    .danger li::marker {
+      color: var(--danger);
+    }
+
+    .success li::marker {
+      color: var(--success);
+    }
+
+    strong {
+      color: #1e293b;
+    }
+
+    /* ------------------------------
+       MOVE-OUT DEADLINE
+    ------------------------------ */
+
+    .deadline {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 18px;
+      align-items: center;
+
+      padding: 24px;
+      margin: 30px 0;
+
+      border: 1px solid #fbbf24;
+      border-radius: var(--radius);
+
+      background: linear-gradient(135deg, #fffbeb, #fef3c7);
+    }
+
+    .deadline-date {
+      min-width: 130px;
+      padding: 16px;
+
+      border-radius: 14px;
+
+      background: #92400e;
+      color: white;
+
+      text-align: center;
+    }
+
+    .deadline-date .month {
+      display: block;
+
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+    }
+
+    .deadline-date .day {
+      display: block;
+
+      font-size: 2.5rem;
+      font-weight: 850;
+      line-height: 1;
+    }
+
+    .deadline-date .year {
+      display: block;
+      margin-top: 4px;
+
+      font-size: 0.85rem;
+    }
+
+    .deadline h2 {
+      margin: 0 0 5px;
+      color: #78350f;
+      font-size: 1.25rem;
+    }
+
+    .deadline p {
+      margin: 0;
+      color: #92400e;
+    }
+
+    /* ------------------------------
+       GOLDEN RULES
+    ------------------------------ */
+
+    .golden-section {
+      margin-top: 32px;
+      padding: 30px;
+
+      border-radius: 22px;
+
+      background:
+        radial-gradient(
+          circle at top right,
+          rgba(59, 130, 246, 0.22),
+          transparent 32%
+        ),
+        #0f172a;
+
+      color: white;
+    }
+
+    .golden-section h2 {
+      margin: 0 0 6px;
+      font-size: 1.55rem;
+    }
+
+    .golden-intro {
+      margin: 0 0 22px;
+      color: #cbd5e1;
+    }
+
+    .golden-rules {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+    }
+
+    .golden-rule {
+      padding: 17px;
+
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 14px;
+
+      background: rgba(255, 255, 255, 0.07);
+    }
+
+    .golden-rule span {
+      display: block;
+      margin-bottom: 8px;
+
+      color: #93c5fd;
+      font-size: 1.25rem;
+      font-weight: 850;
+    }
+
+    .golden-rule p {
+      margin: 0;
+      color: #e2e8f0;
+
+      font-size: 0.88rem;
+      line-height: 1.5;
+    }
+
+    /* ------------------------------
+       CHECKLIST
+    ------------------------------ */
+
+    .checklist {
+      margin-top: 28px;
+      padding: 26px;
+
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+
+      background: var(--surface);
+    }
+
+    .checklist h2 {
+      margin: 0 0 6px;
+    }
+
+    .checklist-subtitle {
+      margin: 0 0 20px;
+      color: var(--muted);
+    }
+
+    .checklist-items {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .check-item {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+
+      padding: 12px;
+
+      border: 1px solid var(--border);
+      border-radius: 10px;
+
+      background: var(--surface-soft);
+    }
+
+    .check-item input {
+      width: 18px;
+      height: 18px;
+      margin-top: 3px;
+
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    .check-item label {
+      cursor: pointer;
+      color: #475569;
+      font-size: 0.92rem;
+    }
+
+    /* ------------------------------
+       DISCLAIMER
+    ------------------------------ */
+
+    .disclaimer {
+      margin-top: 30px;
+      padding: 18px 20px;
+
+      border-left: 4px solid #94a3b8;
+      border-radius: 0 10px 10px 0;
+
+      background: #f1f5f9;
+
+      color: #64748b;
+      font-size: 0.86rem;
+    }
+
+    footer {
+      padding: 25px 0 0;
+      color: #94a3b8;
+
+      text-align: center;
+      font-size: 0.82rem;
+    }
+
+    /* ------------------------------
+       RESPONSIVE
+    ------------------------------ */
+
+    @media (max-width: 900px) {
+      .lease-summary {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .golden-rules {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 700px) {
+      .hero {
+        padding: 52px 20px 45px;
+      }
+
+      .page {
+        width: min(100% - 24px, 1120px);
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card.full {
+        grid-column: auto;
+      }
+
+      .deadline {
+        grid-template-columns: 1fr;
+      }
+
+      .deadline-date {
+        width: 140px;
+      }
+
+      .checklist-items {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .lease-summary {
+        grid-template-columns: 1fr;
+      }
+
+      .golden-rules {
+        grid-template-columns: 1fr;
+      }
+
+      .critical-notice {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ------------------------------
+       PRINT
+    ------------------------------ */
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      .hero {
+        padding: 30px;
+        background: #172554 !important;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+
+      .page {
+        width: 100%;
+        padding: 20px;
+      }
+
+      .card,
+      .critical-notice,
+      .deadline,
+      .golden-section {
+        break-inside: avoid;
+        box-shadow: none;
+      }
+
+      footer {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-inner">
+
+      <div class="eyebrow">
+        Lease Quick Reference
+      </div>
+
+      <h1>Amberson Plaza<br />Apartment 764</h1>
+
+      <p class="hero-subtitle">
+        A practical guide to the rules, financial obligations,
+        deadlines and responsibilities that all three tenants should remember.
+      </p>
+
+      <div class="lease-summary">
+
+        <div class="summary-item">
+          <span class="summary-label">Lease Term</span>
+          <span class="summary-value">Aug 1, 2026 – Jul 15, 2027</span>
+        </div>
+
+        <div class="summary-item">
+          <span class="summary-label">Monthly Rent</span>
+          <span class="summary-value">$1,875 total</span>
+        </div>
+
+        <div class="summary-item">
+          <span class="summary-label">Security Deposit</span>
+          <span class="summary-value">$1,875 total</span>
+        </div>
+
+        <div class="summary-item">
+          <span class="summary-label">Rent Deadline</span>
+          <span class="summary-value">1st of month, before 5 PM</span>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+
+  <!-- MAIN CONTENT -->
+  <main class="page">
+
+    <div class="tenants">
+      <span class="tenant">Vikram Balaji Subrahmanyam</span>
+      <span class="tenant">Upendra Vishwanath Yanamandra Seetharaman</span>
+      <span class="tenant">Vasudhevan Sudharsanan</span>
+    </div>
+
+
+    <!-- CRITICAL NOTICE -->
+    <section class="critical-notice">
+
+      <div class="critical-icon">⚠️</div>
+
+      <div>
+        <h2>All three tenants are jointly and severally liable</h2>
+
+        <p>
+          Each tenant can potentially be held responsible for the
+          <strong>entire $1,875 monthly rent and other lease obligations</strong>,
+          not merely an individual one-third share of $625.
+        </p>
+      </div>
+
+    </section>
+
+
+    <!-- CARDS -->
+    <div class="grid">
+
+      <!-- 1 -->
+      <article class="card danger">
+
+        <div class="card-header">
+          <div class="card-number">01</div>
+          <h2>Rent & Payments</h2>
+        </div>
+
+        <ul>
+          <li>
+            Pay the full <strong>$1,875 rent by the 1st of every month,
+            before 5:00 PM.</strong>
+          </li>
+
+          <li>
+            Late payment carries a <strong>$150 late charge</strong>.
+          </li>
+
+          <li>
+            Additional charges for utilities, repairs, damages and fines
+            may be classified as <strong>Additional Rent</strong>.
+          </li>
+
+          <li>
+            The lease also provides for a service or administrative charge
+            equal to the greater of <strong>15% or $75</strong> for certain
+            missed payments or obligations.
+          </li>
+
+          <li>
+            The security deposit cannot be used as the last month's rent.
+          </li>
+        </ul>
+
+      </article>
+
+
+      <!-- 2 -->
+      <article class="card">
+
+        <div class="card-header">
+          <div class="card-number">02</div>
+          <h2>Utilities & Temperature</h2>
+        </div>
+
+        <ul>
+          <li>
+            Applicable electricity, water, sewage, trash and recycling
+            charges are additional to base rent.
+          </li>
+
+          <li>
+            Keep required utilities active for the entire lease term.
+          </li>
+
+          <li>
+            Maintain the apartment at a minimum of
+            <strong>55°F / approximately 13°C</strong>.
+          </li>
+
+          <li>
+            Keep breakers switched on and appliances plugged in and operable.
+          </li>
+
+          <li>
+            Report leaks, plumbing issues and utility problems immediately
+            in writing.
+          </li>
+        </ul>
+
+      </article>
+
+
+      <!-- 3 -->
+      <article class="card warning">
+
+        <div class="card-header">
+          <div class="card-number">03</div>
+          <h2>Occupancy, Guests & Subletting</h2>
+        </div>
+
+        <ul>
+          <li>
+            Only the <strong>three named tenants</strong> may reside in the apartment.
+          </li>
+
+          <li>
+            No assignment or subletting without the landlord's
+            <strong>prior written consent</strong>.
+          </li>
+
+          <li>
+            Even after an approved sublet or assignment, original tenants may
+            remain financially liable unless expressly released in writing.
+          </li>
+
+          <li>
+            The written guest policy permits visits of
+            <strong>less than one week and not more frequently than once every
+            four months</strong>.
+          </li>
+
+          <li>
+            No pets or animals are permitted under the general lease rule.
+          </li>
+        </ul>
+
+      </article>
+
+
+      <!-- 4 -->
+      <article class="card success">
+
+        <div class="card-header">
+          <div class="card-number">04</div>
+          <h2>Maintenance & Reporting</h2>
+        </div>
+
+        <ul>
+          <li>
+            Submit all ordinary maintenance requests
+            <strong>in writing</strong> through the tenant portal or email.
+          </li>
+
+          <li>
+            Verbal requests do not count as maintenance work orders.
+          </li>
+
+          <li>
+            Management recognizes only fire, uncontrollable overflowing
+            water/sewage and no heat in winter as maintenance emergencies.
+          </li>
+
+          <li>
+            A non-emergency call to the emergency maintenance line may result
+            in a <strong>$150 charge</strong>.
+          </li>
+
+          <li>
+            Save screenshots, emails, photos and other proof of every
+            maintenance report.
+          </li>
+        </ul>
+
+      </article>
+
+
+      <!-- 5 -->
+      <article class="card">
+
+        <div class="card-header">
+          <div class="card-number">05</div>
+          <h2>Apartment Care & Damage</h2>
+        </div>
+
+        <ul>
+          <li>
+            Keep the apartment clean, orderly and free from
+            tenant-caused infestations.
+          </li>
+
+          <li>
+            Tenants are responsible for damage caused by themselves,
+            occupants, family members or guests.
+          </li>
+
+          <li>
+            No alterations without prior written approval.
+          </li>
+
+          <li>
+            <strong>No drilling holes or driving nails or screws</strong>
+            into the premises.
+          </li>
+
+          <li>
+            If applicable, cover at least <strong>80% of wood or vinyl floors</strong>
+            with rugs or carpet, except kitchens and bathrooms.
+          </li>
+        </ul>
+
+      </article>
+
+
+      <!-- 6 -->
+      <article class="card purple">
+
+        <div class="card-header">
+          <div class="card-number">06</div>
+          <h2>Safety, Appliances & Locks</h2>
+        </div>
+
+        <ul>
+          <li>
+            Test smoke detectors and safety devices monthly.
+          </li>
+
+          <li>
+            Replace batteries when necessary and immediately report
+            broken or missing safety devices.
+          </li>
+
+          <li>
+            Do not install unauthorized washers, dryers, space heaters,
+            satellite dishes, cable lines or major appliances.
+          </li>
+
+          <li>
+            Do not install or change locks without authorization.
+          </li>
+
+          <li>
+            Lockouts are generally the tenant's responsibility and may
+            require paying a locksmith.
+          </li>
+        </ul>
+
+      </article>
+
+
+      <!-- 7 -->
+      <article class="card">
+
+        <div class="card-header">
+          <div class="card-number">07</div>
+          <h2>Parking</h2>
+        </div>
+
+        <ul>
+          <li>
+            You may request <strong>one parking permit</strong>.
+          </li>
+
+          <li>
+            Parking is first come, first served. A permit does not guarantee
+            an available space.
+          </li>
+
+          <li>
+            The vehicle must be registered with the landlord and to a named tenant.
+          </li>
+
+          <li>
+            Unauthorized or improperly parked vehicles may be towed without
+            advance notice at the tenant's expense.
+          </li>
+
+          <li>
+            Return the parking permit when vacating.
+          </li>
+        </ul>
+
+      </article>
+
+
+      <!-- 8 -->
+      <article class="card">
+
+        <div class="card-header">
+          <div class="card-number">08</div>
+          <h2>Building Rules</h2>
+        </div>
+
+        <ul>
+          <li>
+            Furniture may only be moved between
+            <strong>8:00 AM and 4:30 PM</strong>, excluding Sundays and holidays.
+          </li>
+
+          <li>
+            Do not obstruct common corridors, stairs, entrances or sidewalks.
+          </li>
+
+          <li>
+            Follow all trash and recycling rules.
+          </li>
+
+          <li>
+            Do not leave belongings or rubbish in common areas.
+          </li>
+
+          <li>
+            The landlord may impose fines for rule violations and classify
+            them as Additional Rent.
+          </li>
+        </ul>
+
+      </article>
+
+
+      <!-- 9 -->
+      <article class="card">
+
+        <div class="card-header">
+          <div class="card-number">09</div>
+          <h2>Insurance & Personal Property</h2>
+        </div>
+
+        <ul>
+          <li>
+            Maintain renter's insurance throughout the lease.
+          </li>
+
+          <li>
+            Minimum required liability coverage:
+            <strong>$100,000</strong>.
+          </li>
+
+          <li>
+            Maintain adequate insurance for personal belongings.
+          </li>
+
+          <li>
+            The landlord broadly disclaims responsibility for loss or damage
+            to personal property.
+          </li>
+
+          <li>
+            Do not leave belongings behind after move-out without written approval.
+          </li>
+        </ul>
+
+      </article>
+
+
+      <!-- 10 -->
+      <article class="card warning">
+
+        <div class="card-header">
+          <div class="card-number">10</div>
+          <h2>Breaking the Lease Early</h2>
+        </div>
+
+        <ul>
+          <li>
+            Simply moving out does not end your lease obligations.
+          </li>
+
+          <li>
+            You may remain responsible for rent, Additional Rent and applicable
+            utilities until a new tenant takes possession.
+          </li>
+
+          <li>
+            The landlord's then-current reletting fee may also apply.
+          </li>
+
+          <li>
+            The <strong>$937.50 promotional credit</strong> may be reversed
+            and have to be repaid.
+          </li>
+
+          <li>
+            Because of joint and several liability, one roommate leaving does
+            not automatically eliminate the others' responsibility.
+          </li>
+        </ul>
+
+      </article>
+
+    </div>
+
+
+    <!-- DEADLINE -->
+    <section class="deadline">
+
+      <div class="deadline-date">
+        <span class="month">MARCH</span>
+        <span class="day">15</span>
+        <span class="year">2027</span>
+      </div>
+
+      <div>
+        <h2>Critical move-out notice deadline</h2>
+
+        <p>
+          Give the landlord at least <strong>120 days' written notice</strong>
+          of your intention to vacate at the end of the lease. For safety,
+          send it by <strong>March 15, 2027</strong>. Failure to provide proper
+          notice may result in a stated penalty of <strong>$900 for a
+          one-bedroom or $1,000 for a two-bedroom apartment</strong>.
+        </p>
+      </div>
+
+    </section>
+
+
+    <!-- MORE CARDS -->
+    <div class="grid">
+
+      <!-- 11 -->
+      <article class="card full success">
+
+        <div class="card-header">
+          <div class="card-number">11</div>
+          <h2>Moving Out & Recovering the Security Deposit</h2>
+        </div>
+
+        <ul>
+          <li>
+            The lease expires on <strong>July 15, 2027 at 5:00 PM</strong>.
+          </li>
+
+          <li>
+            Return the apartment completely empty, clean and in good condition,
+            except for reasonable wear and tear.
+          </li>
+
+          <li>
+            Clean appliances, floors, bathrooms, windows and other required areas.
+          </li>
+
+          <li>
+            Ensure all light bulbs work and remove all trash, furniture and belongings.
+          </li>
+
+          <li>
+            Return all keys and provide management with a forwarding address
+            and completed checkout form.
+          </li>
+
+          <li>
+            Pay all outstanding rent, utilities and other charges.
+          </li>
+
+          <li>
+            A mandatory market-rate carpet-cleaning fee may apply depending on
+            the number of carpeted rooms.
+          </li>
+
+          <li>
+            Additional charges may apply for unusual trash disposal,
+            furniture disposal or extermination/fumigation.
+          </li>
+
+          <li>
+            Unless all three tenants agree otherwise in writing, the remaining
+            security deposit is split equally among the three leaseholders,
+            regardless of who originally paid it.
+          </li>
+        </ul>
+
+      </article>
+
+    </div>
+
+
+    <!-- GOLDEN RULES -->
+    <section class="golden-section">
+
+      <h2>The 5 Golden Rules</h2>
+
+      <p class="golden-intro">
+        If all three roommates remember only five things, make it these.
+      </p>
+
+      <div class="golden-rules">
+
+        <div class="golden-rule">
+          <span>01</span>
+          <p>
+            Pay the full rent before 5 PM on the 1st. Never risk being late.
+          </p>
+        </div>
+
+        <div class="golden-rule">
+          <span>02</span>
+          <p>
+            Report every repair, leak or problem in writing and save proof.
+          </p>
+        </div>
+
+        <div class="golden-rule">
+          <span>03</span>
+          <p>
+            Send the 120-day move-out notice by around March 15, 2027.
+          </p>
+        </div>
+
+        <div class="golden-rule">
+          <span>04</span>
+          <p>
+            Don't sublet, alter the unit or add long-term occupants without
+            written permission.
+          </p>
+        </div>
+
+        <div class="golden-rule">
+          <span>05</span>
+          <p>
+            On move-in day, photograph and video every existing scratch,
+            stain and defect before unpacking.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- MOVE-IN CHECKLIST -->
+    <section class="checklist">
+
+      <h2>Move-In Checklist</h2>
+
+      <p class="checklist-subtitle">
+        Complete these together on or before your first day in the apartment.
+      </p>
+
+      <div class="checklist-items">
+
+        <div class="check-item">
+          <input type="checkbox" id="check1" />
+          <label for="check1">
+            Take a continuous video of the entire apartment before unpacking.
+          </label>
+        </div>
+
+        <div class="check-item">
+          <input type="checkbox" id="check2" />
+          <label for="check2">
+            Photograph every existing scratch, stain, crack and damaged surface.
+          </label>
+        </div>
+
+        <div class="check-item">
+          <input type="checkbox" id="check3" />
+          <label for="check3">
+            Test all smoke detectors and safety devices.
+          </label>
+        </div>
+
+        <div class="check-item">
+          <input type="checkbox" id="check4" />
+          <label for="check4">
+            Test appliances, plumbing, lights, windows, doors and locks.
+          </label>
+        </div>
+
+        <div class="check-item">
+          <input type="checkbox" id="check5" />
+          <label for="check5">
+            Report all pre-existing defects to management immediately in writing.
+          </label>
+        </div>
+
+        <div class="check-item">
+          <input type="checkbox" id="check6" />
+          <label for="check6">
+            Purchase renter's insurance with at least $100,000 liability coverage.
+          </label>
+        </div>
+
+        <div class="check-item">
+          <input type="checkbox" id="check7" />
+          <label for="check7">
+            Confirm which utilities must be placed in the tenants' names.
+          </label>
+        </div>
+
+        <div class="check-item">
+          <input type="checkbox" id="check8" />
+          <label for="check8">
+            Save copies of the lease, riders, addenda and all management communications.
+          </label>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- DISCLAIMER -->
+    <aside class="disclaimer">
+      <strong>Important:</strong> This page is a practical roommate reference
+      based on the lease documents and addenda reviewed. It is not a replacement
+      for the signed lease itself, and where there is any inconsistency, the
+      executed lease and applicable law govern.
+    </aside>
+
+
+    <footer>
+      Amberson Plaza Apartments · 5030 Centre Avenue · Apt 764 · Pittsburgh, PA 15213
+    </footer>
+
+  </main>
+
+</body>
+</html>
